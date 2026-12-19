@@ -1,0 +1,22 @@
+# Android Studio i Gradle
+.gradle/
+.idea/
+*.iml
+build/
+local.properties
+
+# Lokalne klucze i konfiguracja podpisu
+*.jks
+*.keystore
+*.p12
+*.pfx
+keystore.properties
+signing.properties
+.env
+.env.*
+
+# Zbudowane pakiety i pliki lokalne
+*.apk
+*.aab
+__pycache__/
+.DS_Store
