@@ -1,4 +1,4 @@
-# Przy Stole TV
+# Przy Stole TV - Android / Google TV
 
 **Remik 51, Tysiąc, Makao i Kanasta na Android TV i Google TV.** Telewizor pokazuje wspólny stół i wyniki, a każdy gracz trzyma swoje karty na ekranie telefonu. Żeby dołączyć, wystarczy zeskanować kod QR i otworzyć grę w przeglądarce na Androidzie lub iPhonie. Rozgrywka odbywa się w domowej sieci Wi-Fi.
 
