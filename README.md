@@ -8,7 +8,7 @@ W wersji **0.9.0** możesz grać z rodziną i znajomymi albo uzupełnić wolne m
 
 ## Pierwsza gra
 
-1. Zbuduj APK i zainstaluj go na telewizorze z Android TV 8 lub nowszym albo na przystawce z Google TV. Otwórz **Przy Stole**. [Instrukcja budowania APK](#projekt-android)
+1. Zainstaluj go na telewizorze z Android TV 8 lub nowszym albo na przystawce z Google TV. Otwórz **Przy Stole**. 
 2. Wybierz na telewizorze **Remik**, **Tysiąc**, **Makao** lub **Kanastę**. Użyj strzałek i przycisku OK na pilocie.
 3. Połącz telefony z domowym Wi-Fi. TV może korzystać także z kabla Ethernet do tego samego routera. Urządzenia muszą móc się ze sobą komunikować.
 4. Każdy gracz skanuje kod QR z telewizora, otwiera stronę i wpisuje imię. Na iPhonie można użyć Aparatu i otworzyć link w Safari. Na Androidzie można użyć Chrome. Adres z portem i czterocyfrowy kod można też wpisać ręcznie.
